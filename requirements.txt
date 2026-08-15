@@ -13,3 +13,6 @@ pyzbar==0.1.9
 
 # OCR
 pytesseract==0.3.13
+
+# Virtual DJI Tello simulator
+djitellopy-sim==0.2.8
